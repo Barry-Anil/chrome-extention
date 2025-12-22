@@ -1,6 +1,6 @@
 // ===== CONFIG =====
-const LOGIN_API_URL = "https://wikijs.intelliconnectq.com/graphql";
-const CHAT_API_URL  = "https://qdrant-agentic.onrender.com/rag"; // adjust if needed
+const LOGIN_API_URL = "https://wiki.officevg.com/graphql";
+const CHAT_API_URL  = "https://doc-embedding.officevg.com/rag"; // adjust if needed
 
 
 
@@ -191,6 +191,7 @@ logoutBtn.addEventListener("click", () => {
     showLoginOverlay();
     updateAuthStatus(false);
   });
+
 });
 
 // ===== CHAT HANDLERS =====
@@ -242,11 +243,13 @@ async function handleSend() {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        "Authorization": `Bearer ${authToken}`
+        // "Authorization": `Bearer ${authToken}`
       },
       body: JSON.stringify({
         // Adjust to your RAG API request shape
-        query: message
+        query: message,
+        llm_provider: "claude",
+        limit: 3
       })
     });
 

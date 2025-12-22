@@ -28,9 +28,9 @@
   ],
 
   "host_permissions": [
-    "https://qdrant-agentic.onrender.com/*",
+    "https://doc-embedding.officevg.com/*",
     "https://quiet-tomato-cat.fastmcp.app/*",
-    "https://wikijs.intelliconnectq.com/graphql"
+    "https://wiki.officevg.com/graphql"
   ],
 
   "icons": {
